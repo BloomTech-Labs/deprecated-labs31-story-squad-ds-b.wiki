@@ -24,7 +24,7 @@
 1. [Create A Pipeline In Pandas](https://chrisalbon.com/python/data_wrangling/pandas_create_pipeline/)
 1. [Using Pandas pipe function to improve code readability](https://towardsdatascience.com/using-pandas-pipe-function-to-improve-code-readability-96d66abfaf8)
 
-1. Information on S3 File Uploads
+**Information on S3 File Uploads**
 1. [Custom S3 File Upload Middleware. Creating Custom Express Middleware for… | by Brandon Ramirez](https://medium.com/@bran.ramirez.don/s3-file-upload-from-antdesign-394b9ca05de2)
 
 
