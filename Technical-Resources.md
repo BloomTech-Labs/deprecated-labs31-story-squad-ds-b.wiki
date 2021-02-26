@@ -1,9 +1,19 @@
-**Selenium**
+**StorySquadsHQ**
+1. [StorySquadsHQ on Product Hunt](https://www.producthunt.com/@story_hq)
 
+**Architectural Map**
+1. [Figma](https://www.figma.com/file/WaHXdLK2NASoFWYVMZLVNt/Story_Squad?node-id=0%3A1)
+1. [Whimsical](https://www.whimsical.com/architecture-layout-GiKzgeNqx3LJ9ysnJgMrHr)
+
+**Glossary**
+1. [Story Squad Glossary](Glossary)
+
+**Selenium**
 1. [Web Scraping Using Selenium Python | Selenium for Web Scraping](https://www.analyticsvidhya.com/blog/2020/08/web-scraping-selenium-with-python/)
 1. [Web Scraping using Selenium and Python - (8min)](https://www.scrapingbee.com/blog/selenium-python/)
 1. [Web Scraping Using Python Selenium](https://www.toptal.com/python/web-scraping-with-python)
 1. [-Scraping-Google-Images-using-Python](https://github.com/debadridtt/Scraping-Google-Images-using-Python)
+1. [-Web Scraping Images from Google. Web scraping images using Selenium and… | by Anand Suresh](https://medium.com/@wwwanandsuresh/web-scraping-images-from-google-9084545808a2)
 
 **BeautifulSoup (cross-functional scraping tool for writing and illustrations)**
 1. [A Tutorial on Scraping Images from the Web Using BeautifulSoup](https://towardsdatascience.com/a-tutorial-on-scraping-images-from-the-web-using-beautifulsoup-206a7633e948)
@@ -19,6 +29,12 @@
 **TensorFlow**
 1. [--OCR with Keras, TensorFlow, and Deep Learning](https://www.pyimagesearch.com/2020/08/17/ocr-with-keras-tensorflow-and-deep-learning/)
 1. [--Previous Article: OCR: Handwriting recognition with OpenCV, Keras, and TensorFlow](https://www.pyimagesearch.com/2020/08/24/ocr-handwriting-recognition-with-opencv-keras-and-tensorflow/)
+
+**Tesseract**
+1. [Training/Fine Tuning Tesseract OCR LSTM for New Fonts](https://www.youtube.com/watch?v=TpD76k2HYms)
+1. [Training Tessarct: Fine-Tuning for Impact](https://tesseract-ocr.github.io/tessdoc/Training-Tesseract#fine-tuning-for-impact)
+1. [How to Use the Tools Provided to Train Tesseract 4.00](https://tesseract-ocr.github.io/tessdoc/Training-Tesseract)
+1. [Text Ranking Sample for Metrics Guideline](https://docs.google.com/forms/d/e/1FAIpQLSeyxxA958ohucEXl-8grtSmnk93wrbz9oPpAs_62RqeCOIE_g/viewform)
 
 **Pandas Pipeline**
 1. [Create A Pipeline In Pandas](https://chrisalbon.com/python/data_wrangling/pandas_create_pipeline/)
