@@ -1,4 +1,4 @@
-Text
+**Text**
 
 Preprocessing
 
@@ -8,9 +8,10 @@ Evaluation
 
 Hypertuning
 
+Next Steps
 
 
-Illustrations
+**Illustrations**
 
 Preprocessing
 
@@ -19,3 +20,6 @@ Model
 Evaluation
 
 Hypertuning
+
+Next Steps
+
