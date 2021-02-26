@@ -1,16 +1,19 @@
+**Text**
 State of Current Data
-Text
 
-How Data Reflects Target User
+How Data Reflects or Differs from Target User
+
 Ranking System
 
-Illustrations
+**Illustrations**
+State of Current Data
 
-How Data Reflects Target User
-Ranking
+How Data Reflects or Differs from Target User
+
+Ranking System
 
 
-Google Vision API
+**Google Vision API**
 
 
-Scraper(s)
+**Scraper(s)**
