@@ -27,6 +27,30 @@
 **Information on S3 File Uploads**
 1. [Custom S3 File Upload Middleware. Creating Custom Express Middleware for… | by Brandon Ramirez](https://medium.com/@bran.ramirez.don/s3-file-upload-from-antdesign-394b9ca05de2)
 
+**NLP**
+  
+[Keyword Extraction: A Guide to Finding Keywords in Text](https://monkeylearn.com/keyword-extraction/)
+
+[What is Tokenization?](https://www.analyticsvidhya.com/blog/2020/05/what-is-tokenization-nlp/#:~:text=Tokenization%20is%20a%20way%20of,words%2C%20characters%2C%20or%20subwords.&text=As%20each%20token%20is%20a,an%20example%20of%20Word%20tokenization)
+
+[Capitalization/case-folding](https://nlp.stanford.edu/IR-book/html/htmledition/capitalizationcase-folding-1.html)
+
+[Your Guide to Natural Language Processing (NLP) | by Diego Lopez Yse](https://towardsdatascience.com/your-guide-to-natural-language-processing-nlp-48ea2511f6e1)
+
+[Stemming and lemmatization](https://nlp.stanford.edu/IR-book/html/htmledition/stemming-and-lemmatization-1.html)
+
+[Python for NLP: Multi-label Text Classification with Keras](https://stackabuse.com/python-for-nlp-multi-label-text-classification-with-keras/)
+ 
+[Using keyword extraction for unsupervised text classification in NLP](https://towardsdatascience.com/using-keyword-extraction-for-unsupervised-text-classification-in-nlp-10433a1c0cf9)
+
+[Keras Tuner with Bayesian Optimization](https://spacy.io/usage/spacy-101)
+
+[spaCy 101: Everything you need to know · spaCy Usage Documentation](https://www.kaggle.com/pratsbhatt/keras-tuner-with-bayesian-optimization)
+
+[spaCy: Named Entities](https://spacy.io/usage/linguistic-features#named-entities)
+
+
+
 
 >--Techniques/Resources Used/Explored by DS in Labs31 for Story Squad
 
