@@ -1,12 +1,12 @@
 **Text**
-1. State of Current Data
+1. State of Current Data - where and how stored, retrieved
 
 1. How Data Reflects or Differs from Target User
 
 1. Ranking System
 
 **Illustrations**
-1. State of Current Data
+1. State of Current Data - where and how stored, retrieved
 
 1. How Data Reflects or Differs from Target User
 
