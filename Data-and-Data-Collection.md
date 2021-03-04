@@ -15,4 +15,7 @@
 **Google Vision API**
 Google Vision API The illustration endpoint uses Google vision API to moderate the submitted drawings. The stakeholders want to move away from using Google Vision, so this endpoint should be removed when we are confident in our Tesseract OCR model's performance.
 
-**Scraper(s)**
+**State of Scraper(s)**
+1. Labs30
+
+1. Labs31
