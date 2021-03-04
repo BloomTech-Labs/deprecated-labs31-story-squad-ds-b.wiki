@@ -1,25 +1,25 @@
 **Text**
 
-Preprocessing
+1. Preprocessing
 
-Model
+1. Model
 
-Evaluation
+1. Evaluation
 
-Hypertuning
+1. Hypertuning
 
-Next Steps
+1. Next Steps
 
 
 **Illustrations**
 
-Preprocessing
+1. Preprocessing
 
-Model
+1. Model
 
-Evaluation
+1. Evaluation
 
-Hypertuning
+1. Hypertuning
 
-Next Steps
+1. Next Steps
 
