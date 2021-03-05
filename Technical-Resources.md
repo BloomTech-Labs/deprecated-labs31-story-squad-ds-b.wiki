@@ -45,7 +45,7 @@
 **Fonts**
 1. [Google Fonts](https://github.com/google/fonts/blob/master/ofl/indieflower/IndieFlower-Regular.ttf?raw=true)
 1. [1001 Fonts](https://www.1001fonts.com/children+handwriting-fonts.html?page=1)
-1. [Putting Text On an Image](Based on https://www.haptik.ai/tech/putting-text-on-image-using-python/)
+1. [Putting Text On an Image](https://www.haptik.ai/tech/putting-text-on-image-using-python/)
 1. [Color Names](https://en.wikipedia.org/wiki/X11_color_names))
 
 **Pandas Pipeline**
