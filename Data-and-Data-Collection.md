@@ -16,6 +16,9 @@ Considerations for preprocessing text data from a virtual classroom teacher's pe
 1. Kiddos may submit work on lined, unlined, or colored paper
 1. Kiddos don’t always write horizontally, even on lined paper
 1. objects are often lying on top of the papers (hands and fingers, writing utensils, lollipops, pets, etc.) and can partially block text
+1. Kiddos often submit images of their work in taken midair
+1. Kiddos often crumple their work and then flatten it out and decide to submit it
+
 
 
 ## **Illustrations**  
