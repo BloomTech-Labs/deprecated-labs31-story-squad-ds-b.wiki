@@ -42,6 +42,12 @@
 1. [How to Use the Tools Provided to Train Tesseract 4.00](https://tesseract-ocr.github.io/tessdoc/Training-Tesseract)
 1. [Text Ranking Sample for Metrics Guideline](https://docs.google.com/forms/d/e/1FAIpQLSeyxxA958ohucEXl-8grtSmnk93wrbz9oPpAs_62RqeCOIE_g/viewform)
 
+**Fonts**
+1. [Google Fonts](https://github.com/google/fonts/blob/master/ofl/indieflower/IndieFlower-Regular.ttf?raw=true)
+1. [1001 Fonts](https://www.1001fonts.com/children+handwriting-fonts.html?page=1)
+1. [Putting Text On an Image](Based on https://www.haptik.ai/tech/putting-text-on-image-using-python/)
+1. [Color Names](https://en.wikipedia.org/wiki/X11_color_names))
+
 **Pandas Pipeline**
 1. [Create A Pipeline In Pandas](https://chrisalbon.com/python/data_wrangling/pandas_create_pipeline/)
 1. [Using Pandas pipe function to improve code readability](https://towardsdatascience.com/using-pandas-pipe-function-to-improve-code-readability-96d66abfaf8)
