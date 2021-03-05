@@ -27,3 +27,5 @@ Inside the WSL command-line interface, I then open my .bashrc file and add the s
 
 
 The final step is to set the PATH inside the notebook to specify how to navigate to the file through the WSL.  It is unclear why this solution is not working, and I continue to receive the ‘executable not found in PATH’ error.  
+
+Examples are documented in the notebook and my blogpost.
