@@ -1,10 +1,5 @@
 ## **Text**
 ## State of Current Data
-
-You have two sources of data: 
-1. 200 authentic story samples (contact Story Squad stakeholder for zip)
-2. The synthetic training data generating function in generate_synthetic_data.ipynb
-
 One team member should take over improving the function in generate_synthetic_data.ipynb and make it their own. The below ideas for improving the code are in that notebook, as well.
 
 ## Bugs that still need to be fixed in the function:
