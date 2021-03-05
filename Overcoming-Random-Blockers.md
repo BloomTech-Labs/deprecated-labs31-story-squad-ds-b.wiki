@@ -16,16 +16,13 @@ There is a significant difference between PATH and Classpath.  PATH is an enviro
 
 
 
-The PATH is the system variable that your operating system uses to locate needed executables from the command line or terminal window. We can set the PATH system variable using the System Utility in the Control Panel on Windows, or in your shell's startup file on Linux.  Because I have a Windows system with a Linux subsystem (WSL), I have to set PATH variables in both locations when the installers do not automatically do so.  
+The PATH is the system variable that your operating system uses to locate needed executables from the command line or terminal window. We can set the PATH system variable using the System Utility in the Control Panel on Windows, or in your shell's startup file on Linux.  Because I have a Windows system with a Linux subsystem (WSL), I have to set PATH variables in both locations when the installers do not automatically do so.
 
-
-
-As seen above, I find the google chrome executable and set the environment variable PATH in my Windows control panel.
+I find the google chrome executable and set the environment variable PATH in my Windows control panel.
 
 
 
 Inside the WSL command line interface, I then open my .bashrc file and add the same PATH as a browser, just as you would for firefox.
-
 
 
 
