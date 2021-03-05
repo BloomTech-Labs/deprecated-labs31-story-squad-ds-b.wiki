@@ -6,6 +6,17 @@
 
 1. Ranking System
 
+Considerations for preprocessing text data from a virtual classroom teacher's perspective:
+1. Kiddos sometimes write on unlevel surfaces (like beds, rocks, tree stumps, laundry piles, etc.)
+1. Pencils can produce very dark and wide width characters (most students don’t have access to sharpeners like they do at school)
+1. Mechanical pencils (the few students who had them) produce very light and thin width characters
+1. Pens and mechanical pencils often poke holes through the paper (writing on unlevel surfaces)
+1. Challenges with character spacing (overlapping, gaps, a mixture of the two)
+1. Kiddos like to write in color, not just black and white
+1. Kiddos may submit work on lined, unlined, or colored paper
+1. Kiddos don’t always write horizontally, even on lined paper
+
+
 ## **Illustrations**  
 A previous team worked on scoring hand-drawn illustrations as a part of the “Read, Write, Draw!” activity.  Our task is to review their model and findings and integrate their work into the application flow.  Upon review, we determine that integration into the application is a relatively simple task, with no more than a few lines of code.  However, model evaluations find that results produced do not meet stakeholders’ expectations because of the state of the data. 
 
