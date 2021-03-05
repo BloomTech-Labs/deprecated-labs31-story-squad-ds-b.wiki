@@ -1,4 +1,4 @@
-## **Text**
+**Text**
 
 1. State of Current Data - where and how stored, retrieved
 
