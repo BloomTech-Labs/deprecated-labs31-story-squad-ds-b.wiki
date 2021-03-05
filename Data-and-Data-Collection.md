@@ -1,6 +1,6 @@
 # **Text**
 
-1. State of Current Data
+## State of Current Data
 
 You have two sources of data: 
 1. 200 authentic story samples (contact Story Squad stakeholder for zip)
@@ -13,9 +13,9 @@ One team member should take over improving the function in generate_synthetic_da
 - Line spacing matches height of font much less frequently than it should
 ## Ideas to experiment with/iterate on in future versions to better mimic real data:
 - Handwriting variation; no 2 letters look exactly the same. Two ideas for this:
- -- Some fonts have more than one symbol per character. This can be activated by passing in "features='aalt'" as an argument. Libraqm is the 
+ * Some fonts have more than one symbol per character. This can be activated by passing in "features='aalt'" as an argument. Libraqm is the 
 package you need to use this, and it is compatible with Pillow (but not PIL). Supposedly it's built in to versions of Pillow starting with 5.0; you should figure out how to use that library.
- -- Refactor the function so that it uses multiple fonts per string (variable name 'story'). You'll probably want a for loop for this.
+ * Refactor the function so that it uses multiple fonts per string (variable name 'story'). You'll probably want a for loop for this.
 - Lighting variation across pages, e.g. dark in one corner with a gradient of light across the rest of the page
 - Eraser marks that make the background of one word/phrase/character much darker than the overall shade of the sheet of paper
 - Variation in darkness of "pencil" (text color) across the page
@@ -25,13 +25,9 @@ package you need to use this, and it is compatible with Pillow (but not PIL). Su
 - Tilted pages (rotate image a few degrees left or right)
 - Skewed pages. It will help to look at the authentic samples to see what is meant by this. In many samples, the camera is not perfectly parallel to the page, so the left edge of the paper is longer than the right edge or vice versa.
 (Once you have fixed line spacing issue) Use "offset" variable to randomize how close to the "lined paper" the words are. Offset is currently set to zero.
- -- The intuition here is that some people write sentences such that the bottom of the text perfectly brushes up with the line below, others write sentences more vertically centered between the above and below lines, etc.
+ *  The intuition here is that some people write sentences such that the bottom of the text perfectly brushes up with the line below, others write sentences more vertically centered between the above and below lines, etc.
 
 Separate from the authenticity of the synthetic images from a straightforward 'appearance' perspective is the matter of how well the text samples themselves match the writing abilities of 3rd-5th graders. See notebook for discussion of this problem.
-
-1. How Data Reflects or Differs from Target User
-
-1. Ranking System
 
 ## Considerations for preprocessing text data from a virtual classroom teacher's perspective:
 1. Kiddos sometimes write on unlevel surfaces (like beds, rocks, tree stumps, laundry piles, etc.)
@@ -58,9 +54,9 @@ The images hosted on and scraped from the Artsonia website represent the demogra
 Note:  As long as the images scraped from Artsonia.com are used only to train the model, and we do not scrape too many at one time, overburdening the Artsonia website with requests, we are operating within their documented, public-facing Artsonia Acceptable Use and Conduct Clause 12.7, 10, & 11 and Robots.txt use case for crawlers.  None of the illustrations will be published, displayed, or sold for profit.  If you decide to use another website to source images, make sure to research their acceptable use and robot.txt documentation carefully to avoid infringement.  
 
 ## **Google Vision API**
-Google Vision API The illustration endpoint uses Google vision API to moderate the submitted drawings. The stakeholders want to move away from using Google Vision, so this endpoint should be removed when we are confident in our Tesseract OCR model's performance.
+The illustration endpoint uses Google vision API to moderate the submitted drawings. The stakeholders want to move away from using Google Vision, so this endpoint should be removed when we are confident in our Tesseract OCR model's performance.
 
-## **State of Scraper(s)**
+## **State of Image Scraper(s)**
 1. Labs30 used a GitHub repo to scrape Google images to train the model.  The challenge is that the scraped images do not represent the target user and are not all hand-drawn images.  Therefore the model cannot rank them appropriately, and kiddos will not receive leveled matchups. 
 
 1. Labs31 ran into IT issues documented in the Overcoming Unique Blockers section while building an illustration scraper.  It is incomplete.  There is an opportunity to either fix this one or start from scratch.  You can find it in the notebooks section of the repo.
