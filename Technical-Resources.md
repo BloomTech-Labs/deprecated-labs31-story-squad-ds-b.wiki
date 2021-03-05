@@ -8,6 +8,12 @@
 **Glossary**
 1. [Story Squad Glossary](Glossary)
 
+**Synthetic Story Sample Generation with Pillow**
+1. [How to use Pillow, a fork of PIL](https://www.pythonforbeginners.com/gui/how-to-use-pillow)
+2. [Create images with Python PIL and Pillow and write text on them](https://code-maven.com/create-images-with-python-pil-pillow)
+3. [Putting Text on Image Using Python](https://www.haptik.ai/tech/putting-text-on-image-using-python/)
+4. [Pillow Docs!](https://pillow.readthedocs.io/en/stable/index.html)
+
 **Selenium**
 1. [Web Scraping Using Selenium Python | Selenium for Web Scraping](https://www.analyticsvidhya.com/blog/2020/08/web-scraping-selenium-with-python/)
 1. [Web Scraping using Selenium and Python - (8min)](https://www.scrapingbee.com/blog/selenium-python/)
