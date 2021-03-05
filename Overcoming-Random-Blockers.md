@@ -15,7 +15,6 @@ I have a Linux subsystem, Ubuntu, that runs as WSL.  I combine the following res
 There is a significant difference between PATH and Classpath.  PATH is an environment variable the operating system uses to find the executables.  Classpath is an environment variable the Java compiler uses to find the path of classes.  For example, in Python, we give the following command to temporarily change the PATH or the environment variable for the version of Python we are using.
 
 
-Proctor RJ, 2021  |  Story Squad Repo and Wiki Pages
 
 The PATH is the system variable that your operating system uses to locate needed executables from the command line or terminal window. We can set the PATH system variable using the System Utility in the Control Panel on Windows, or in your shell's startup file on Linux.  Because I have a Windows system with a Linux subsystem (WSL), I have to set PATH variables in both locations when the installers do not automatically do so.  
 
