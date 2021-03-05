@@ -6,8 +6,7 @@
 
 1. Ranking System
 
-**Illustrations**
-
+**Illustrations**  
 A previous team worked on scoring hand-drawn illustrations as a part of the “Read, Write, Draw!” activity.  Our task is to review their model and findings and integrate their work into the application flow.  Upon review, we determine that integration into the application is a relatively simple task, with no more than a few lines of code.  However, model evaluations find that results produced do not meet stakeholders’ expectations because of the state of the data. 
 
 Web Developers use the illustration rankings produced by the model to create skill-level matchups.  Because the data the model is currently trained on does not represent the target user, the matchup pairings will only be appropriately leveled some of the time, less than 40%.  The current data represents the illustrative abilities of children of unknown ages and grades, teachers, collegiate artists, professional artists, and the artwork is not all hand-drawn.  Also included in the training dataset are anatomical drawings.  This is not reflective of a dataset in COPPA compliance.  While our training dataset does not strictly need to be in COPPA compliance.  It does need to reflect the drawings that will be presented to it by our target user.
