@@ -25,7 +25,7 @@ There are 5 core data science problems that data scientists working on Story Squ
 
 4. Match users (kids) with each other based on a combined reading/writing ability score so that within and between teams, kids are playing with kids of similar ability levels.
 
-An Implementation Problem
+### An Implementation Problem
 
 5. Finally, the data science team needs to set up a database (probably PostGres/S3 bucket) of submissions, for 2 purposes:
  - Storing future submissions allows the model to be retrained and improved as more data comes in.
