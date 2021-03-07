@@ -6,7 +6,7 @@
 1. [Whimsical](https://www.whimsical.com/architecture-layout-GiKzgeNqx3LJ9ysnJgMrHr)
 
 **Glossary**
-1. [Story Squad Glossary](Glossary)
+1. [Story Squad Glossary](https://docs.google.com/document/d/1QxGLGzUq3rJQ5GeNMJxlIPWZ1NMsb5GIIjeDEQXBaBU/edit)
 
 **Synthetic Story Sample Generation with Pillow**
 1. [How to use Pillow, a fork of PIL](https://www.pythonforbeginners.com/gui/how-to-use-pillow)
